@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form th:action="@{/register}" method="post" enctype="multipart/form-data">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br>
+        
+        <label for="contact">Contact:</label>
+        <input type="text" id="contact" name="contact" required><br>
+        
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required><br>
+        
+        <label for="imageFile">Image:</label>
+        <input type="file" id="imageFile" name="imageFile"><br>
+        
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>
